@@ -2151,3 +2151,182 @@ a.chip:hover {
     row-gap: 4px;
   }
 }
+
+/* ---------- Brand links on the product-line page ---------- */
+a.chip[target="_blank"]::after,
+table.brands a[target="_blank"]::after { content: " ↗"; }
+a.chip--ext {
+  background: transparent;
+  border: 1px solid var(--line-light);
+  color: var(--on-light-muted);
+}
+a.chip--ext:hover {
+  background: transparent;
+  border-color: var(--accent-ink);
+  color: var(--accent-ink);
+}
+table.brands a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+table.brands a:hover { color: var(--accent-ink); }
+a.brand-ext {
+  margin-left: 10px;
+  font-family: var(--sans);
+  font-size: 13px;
+  letter-spacing: 0.02em;
+  color: var(--accent-ink);
+  white-space: nowrap;
+}
+
+/* ---------- HID / Figaro catalogs ---------- */
+.crumbs--text {
+  letter-spacing: 0.02em;
+  text-transform: none;
+  font-size: 14px;
+}
+.page-hero .hero-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 22px;
+  margin-top: var(--s-4);
+}
+.page-hero .hero-links .link-arrow { color: var(--cream); margin-top: 0; }
+.page-hero .hero-links a[target="_blank"]::after { content: " ↗"; }
+.cat-block + .cat-block { margin-top: var(--s-8); }
+.cat-kicker {
+  font-size: 13px;
+  letter-spacing: 0.16em;
+  color: var(--accent-ink);
+}
+.cat-block > h2 { margin-top: 8px; }
+.cat-sub {
+  margin-top: var(--s-6);
+  scroll-margin-top: 96px;
+}
+.cat-sub h3 {
+  font-family: var(--serif);
+  font-size: var(--fs-title);
+  line-height: 1.35;
+}
+.cat-intro {
+  margin-top: 8px;
+  max-width: 44em;
+  font-size: 17px;
+  line-height: 1.7;
+}
+.sku-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: var(--s-3);
+}
+.sku {
+  display: grid;
+  gap: 8px;
+  align-content: start;
+  padding: 18px 18px 16px;
+  background: #fff;
+  border: 1px solid var(--line-light);
+}
+.section--cream .sku { background: var(--paper); }
+.sku__name {
+  font-family: var(--serif);
+  font-size: 18px;
+  line-height: 1.4;
+}
+.sku__text {
+  font-size: 15px;
+  line-height: 1.65;
+}
+.sku__list {
+  display: grid;
+  gap: 4px;
+  font-size: 16px;
+  line-height: 1.6;
+}
+.sku__list li::before { content: "・"; }
+.sku--solo { max-width: 36em; }
+table.catalog {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 16px;
+  margin-top: var(--s-3);
+  min-width: 720px;
+}
+table.catalog--duo { min-width: 520px; }
+table.catalog th {
+  text-align: left;
+  font-weight: 500;
+  font-size: 13px;
+  color: var(--on-light-muted);
+  padding: 10px 16px 10px 0;
+  border-bottom: 1px solid var(--line-light);
+}
+table.catalog td {
+  padding: 14px 16px 14px 0;
+  border-bottom: 1px solid var(--line-light);
+  vertical-align: top;
+  line-height: 1.55;
+}
+table.catalog td:first-child {
+  font-family: var(--serif);
+  white-space: nowrap;
+}
+table.catalog tr:hover td { background: rgba(236, 226, 209, 0.35); }
+@media (max-width: 860px) {
+  .sku-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 620px) {
+  .table-wrap table.catalog { min-width: 0; }
+  table.catalog thead { display: none; }
+  table.catalog,
+  table.catalog tbody { display: block; }
+  table.catalog tbody { display: grid; gap: 12px; }
+  table.catalog tr {
+    display: grid;
+    gap: 4px;
+    padding: 16px;
+    background: #fff;
+  }
+  .section--cream table.catalog tr { background: var(--paper); }
+  table.catalog tr:hover td { background: transparent; }
+  table.catalog td {
+    display: grid;
+    grid-template-columns: 5.5em 1fr;
+    gap: 10px;
+    padding: 0;
+    border: 0;
+  }
+  table.catalog td::before {
+    color: var(--on-light-muted);
+    font-size: 13px;
+  }
+  table.catalog td:first-child { white-space: normal; font-size: 17px; }
+  html[lang="en"] table.catalog td,
+  html[lang="ja"] table.catalog td { grid-template-columns: 6.8em 1fr; }
+  table.catalog--gas td:nth-child(1)::before { content: "型號"; }
+  table.catalog--gas td:nth-child(2)::before { content: "方式"; }
+  table.catalog--gas td:nth-child(3)::before { content: "特性"; }
+  table.catalog--gas td:nth-child(4)::before { content: "對象氣體"; }
+  html[lang="zh-CN"] table.catalog--gas td:nth-child(1)::before { content: "型号"; }
+  html[lang="zh-CN"] table.catalog--gas td:nth-child(3)::before { content: "特性"; }
+  html[lang="zh-CN"] table.catalog--gas td:nth-child(4)::before { content: "对象气体"; }
+  html[lang="en"] table.catalog--gas td:nth-child(1)::before { content: "Model"; }
+  html[lang="en"] table.catalog--gas td:nth-child(2)::before { content: "Type"; }
+  html[lang="en"] table.catalog--gas td:nth-child(3)::before { content: "Notes"; }
+  html[lang="en"] table.catalog--gas td:nth-child(4)::before { content: "Target"; }
+  html[lang="ja"] table.catalog--gas td:nth-child(1)::before { content: "型番"; }
+  html[lang="ja"] table.catalog--gas td:nth-child(2)::before { content: "方式"; }
+  html[lang="ja"] table.catalog--gas td:nth-child(3)::before { content: "特性"; }
+  html[lang="ja"] table.catalog--gas td:nth-child(4)::before { content: "対象ガス"; }
+  table.catalog--duo td:nth-child(1)::before { content: "型號"; }
+  table.catalog--duo td:nth-child(2)::before { content: "說明"; }
+  html[lang="zh-CN"] table.catalog--duo td:nth-child(1)::before { content: "型号"; }
+  html[lang="zh-CN"] table.catalog--duo td:nth-child(2)::before { content: "说明"; }
+  html[lang="en"] table.catalog--duo td:nth-child(1)::before { content: "Model"; }
+  html[lang="en"] table.catalog--duo td:nth-child(2)::before { content: "Description"; }
+  html[lang="ja"] table.catalog--duo td:nth-child(1)::before { content: "型番"; }
+  html[lang="ja"] table.catalog--duo td:nth-child(2)::before { content: "説明"; }
+}
