@@ -1,6 +1,6 @@
 # LTG 隆電 — GitHub Pages 草稿預覽
 
-這是隆電（公司中文名稱 **隆電**）形象網站的靜態設計提案，五頁、無建置流程。GitHub Pages 從 `main` 分支**根目錄**發布。
+這是隆電（公司中文名稱 **隆電**）形象網站的靜態設計提案，六頁、無建置流程。GitHub Pages 從 `main` 分支**根目錄**發布。
 
 **草稿預覽（不是正式官網）：** https://longtrump.github.io/longtrump-website-draft/
 
@@ -13,10 +13,13 @@ Pages 現況：來源為 `main` / `/`，沒有 CNAME、沒有自訂網域。根�
 ```
 index.html        首頁
 brands.html       產品線
+applications.html 產品應用（四語：根目錄、zh-cn/、en/、ja/）
 rochester.html    Rochester 查詢
 about.html        關於隆電
 contact.html      聯絡我們
 assets/           樣式、腳本、favicon、公司 logo
+assets/images/applications/  應用示意圖
+assets/docs/applications/    應用規格書與說明書（PDF）
 images/           主視覺與橫幅圖
 ```
 
@@ -26,11 +29,12 @@ images/           主視覺與橫幅圖
 
 # LTG 隆電 — 形象網站（設計提案）
 
-靜態網站，五頁，無建置流程。直接用瀏覽器打開 `index.html` 即可。
+靜態網站，六頁，無建置流程。直接用瀏覽器打開 `index.html` 即可。
 
 ```
 index.html        首頁（主視覺、定位、能力、產品線、應用工程、品質、據點、CTA）
 brands.html       產品線（五條線 + Rochester 查詢入口 + 11 個代理品牌總表）
+applications.html 產品應用（四個應用整合、示意圖、規格書與說明書）
 rochester.html    Rochester 查詢頁（Search Engine、16 欄結果、精選料號、原廠簡介）
 about.html        關於隆電（簡介、信念、沿革、組織分工、據點）
 contact.html      聯絡我們（總部資訊、Google 地圖、據點、需求表單）
@@ -117,7 +121,7 @@ GET https://4j91yv4ms6.execute-api.us-east-1.amazonaws.com/fetch?key=<料號或�
 ## 驗證
 
 ```powershell
-node tools/audit.mjs     # 版面溢出、圖片、reveal、h1、字體（五頁 × 三寬度）
+node tools/audit.mjs     # 版面溢出、圖片、reveal、h1、字體（六頁 × 三寬度）
 node tools/checks.mjs    # 文字對比、行動版選單開合
 node tools/rl-check.mjs  # Rochester 查詢：16 欄、與原頁逐列比對、空結果、斷線、手機
 ```

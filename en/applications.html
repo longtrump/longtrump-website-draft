@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add('js')</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Applications | Long Trump Corporation</title>
+<meta name="description" content="Application references from Long Trump Corporation: the Synzen CHARON front-end GNSS module, a WIFI air-quality sensor, Telit 4G and HID integration, and SPS sensors with Telit 4G. Diagrams, specifications, and instructions.">
+<meta name="theme-color" content="#0c1725">
+  <link rel="alternate" hreflang="zh-Hant" href="../applications.html">
+  <link rel="alternate" hreflang="zh-CN" href="../zh-cn/applications.html">
+  <link rel="alternate" hreflang="en" href="applications.html">
+  <link rel="alternate" hreflang="ja" href="../ja/applications.html">
+  <link rel="alternate" hreflang="x-default" href="../applications.html">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500&family=Noto+Sans+SC:wght@400;500&family=Noto+Sans:wght@300;400;500&family=Noto+Serif:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<header class="site-header is-solid" id="header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="index.html" aria-label="Long Trump LTG home">
+      <img class="brand__logo" src="../assets/logo-ltg-light.png" alt="Long Trump LTG" width="280" height="70">
+    </a>
+    <nav class="nav" id="nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="brands.html">Products</a>
+      <a href="applications.html" aria-current="page">Applications</a>
+      <a href="rochester.html">Rochester</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <a href="../applications.html" hreflang="zh-Hant" lang="zh-Hant">繁中</a>
+      <a href="../zh-cn/applications.html" hreflang="zh-CN" lang="zh-CN">简中</a>
+      <a href="applications.html" hreflang="en" lang="en" aria-current="true">English</a>
+      <a href="../ja/applications.html" hreflang="ja" lang="ja">日本語</a>
+    </div>
+    </nav>
+    <a class="header-cta" href="contact.html">Inquire</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="nav" aria-label="Open menu" data-label-open="Open menu" data-label-close="Close menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-hero page-hero--image">
+    <div class="page-hero__media">
+      <img src="../images/module-pcb.png" alt="Close-up of a wireless-module circuit board on a deep blue ground" width="1024" height="572">
+    </div>
+    <div class="wrap">
+      <h1>Four applications,<br>from part to system.</h1>
+      <p>Reference integrations from Long Trump Corporation: diagrams, partner brands, and the specifications and instructions available to download. Electrical detail lives in those documents.</p>
+      <nav class="app-jump" aria-label="Applications">
+        <a href="#charon">Synzen CHARON</a>
+        <a href="#air-quality">WIFI air quality</a>
+        <a href="#telit-hid">Telit 4G &amp; HID</a>
+        <a href="#sps">SPS &amp; Telit 4G</a>
+      </nav>
+    </div>
+  </section>
+
+  <article class="section section--paper" id="charon" aria-labelledby="charon-title">
+    <div class="wrap">
+      <div class="app">
+        <div class="app__figs reveal">
+            <figure>
+              <img src="../assets/images/applications/synzen-charon-1.jpg" alt="Synzen CHARON (SZA-N-4G32) front-end diagram: an antenna into the module, then into a Telit GNSS receiver." width="1274" height="847" loading="lazy">
+              <figcaption>Wiring: antenna, CHARON (SZA-N-4G32), Telit receiver.</figcaption>
+            </figure>
+            <figure>
+              <img src="../assets/images/applications/synzen-charon-2.jpg" alt="Evaluation board marked with the CHARON front-end module, a multiband antenna, and a Telit receiver." width="1065" height="534" loading="lazy">
+              <figcaption>Evaluation board: CHARON front-end, multiband antenna, Telit receiver.</figcaption>
+            </figure>
+        </div>
+        <div class="app__body reveal" style="--d:80ms">
+          <p class="app__kicker">01</p>
+          <h2 id="charon-title">Synzen CHARON front-end GNSS module</h2>
+          <p class="lede">An integration diagram for Synzen’s CHARON front-end module (SZA-N-4G32) and a Telit GNSS receiver. The first figure shows the antenna, the front-end module, and the receiver. The second marks CHARON, the multiband antenna, and the Telit receiver on an evaluation board.</p>
+          <div class="pline__brands" role="group" aria-label="Partner brands">
+              <a class="chip" href="https://synzen.com.tw/" target="_blank" rel="noopener noreferrer">Synzen<span class="sr-only"> (opens in a new window)</span></a>
+              <a class="chip" href="https://www.telit.com/" target="_blank" rel="noopener noreferrer">Telit<span class="sr-only"> (opens in a new window)</span></a>
+          </div>
+          <h3 class="app__label">Downloads</h3>
+          <ul class="doc-list">
+            <li>
+              <a class="doc" href="../assets/docs/applications/charon-sza-n-4g32-fem.pdf">
+                <span class="doc__kind">Specifications</span>
+                <span class="doc__name">CHARON SZA-N-4G32 FEM</span>
+                <time datetime="2024-03-26">2024/03/26</time>
+              </a>
+            </li>
+            <li>
+              <a class="doc" href="../assets/docs/applications/charon-sza-n-4g32-datasheet-rev1-2.pdf">
+                <span class="doc__kind">Setting Instructions</span>
+                <span class="doc__name">CHARON SZA-N-4G32 Datasheet Rev 1.2</span>
+                <time datetime="2024-03-26">2024/03/26</time>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="section section--cream" id="air-quality" aria-labelledby="air-quality-title">
+    <div class="wrap">
+      <div class="app">
+        <div class="app__figs reveal">
+            <figure>
+              <img src="../assets/images/applications/wifi-air-quality-sensor.png" alt="WIFI air-quality sensor diagram: battery, power stage, Telit GS2011M, and a Figaro sensor, plus a photograph of the board." width="1920" height="1080" loading="lazy">
+              <figcaption>System blocks and the board: battery, power, Telit GS2011M, Figaro.</figcaption>
+            </figure>
+        </div>
+        <div class="app__body reveal" style="--d:80ms">
+          <p class="app__kicker">02</p>
+          <h2 id="air-quality-title">WIFI Air Quality Sensor Application</h2>
+          <p class="lede">An air-quality sensor application from Figaro, JHT, and Telit. The diagram connects the battery, the power stage, the Telit GS2011M, and the Figaro sensor, and includes a photograph of the board. Specifications, hardware data, and the operating guide are below.</p>
+          <div class="pline__brands" role="group" aria-label="Partner brands">
+              <a class="chip" href="http://www.figaro.co.jp/en/" target="_blank" rel="noopener noreferrer">Figaro<span class="sr-only"> (opens in a new window)</span></a>
+              <a class="chip" href="http://www.jht-energy.com/" target="_blank" rel="noopener noreferrer">JHT<span class="sr-only"> (opens in a new window)</span></a>
+              <a class="chip" href="https://www.telit.com/" target="_blank" rel="noopener noreferrer">Telit<span class="sr-only"> (opens in a new window)</span></a>
+          </div>
+          <h3 class="app__label">Downloads</h3>
+          <ul class="doc-list">
+            <li>
+              <a class="doc" href="../assets/docs/applications/gs2011m-pb-00110.pdf">
+                <span class="doc__kind">Telit WIFI Specifications</span>
+                <span class="doc__name">GS 2011M Product Manual</span>
+                <time datetime="2018-03-14">2018/03/14</time>
+              </a>
+            </li>
+            <li>
+              <a class="doc" href="../assets/docs/applications/tgs8100.pdf">
+                <span class="doc__kind">Figaro CO2 Specifications</span>
+                <span class="doc__name">TGS 8100 Spec</span>
+                <time datetime="2018-03-14">2018/03/14</time>
+              </a>
+            </li>
+            <li>
+              <a class="doc" href="../assets/docs/applications/gs-figaro-sch-20160307.pdf">
+                <span class="doc__kind">Application Integration Hardware Data</span>
+                <span class="doc__name">H/W Design Folder</span>
+                <time datetime="2018-03-14">2018/03/14</time>
+              </a>
+            </li>
+            <li>
+              <a class="doc" href="../assets/docs/applications/gs2011m-figaro-tgs8100-userguide-v2.pdf">
+                <span class="doc__kind">Operational Process Introduction</span>
+                <span class="doc__name">GS2011M + FIGARO(TGS8100) User Guide v2</span>
+                <time datetime="2018-03-14">2018/03/14</time>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="section section--paper" id="telit-hid" aria-labelledby="telit-hid-title">
+    <div class="wrap">
+      <div class="app">
+        <div class="app__figs reveal">
+            <figure>
+              <img src="../assets/images/applications/telit-4g-hid.png" alt="Telit 4G and HID integration diagram: an HID reader module into a Telit LE910, then into the Telit cloud." width="1920" height="1080" loading="lazy">
+              <figcaption>HID reader module, Telit LE910, Telit cloud.</figcaption>
+            </figure>
+        </div>
+        <div class="app__body reveal" style="--d:80ms">
+          <p class="app__kicker">03</p>
+          <h2 id="telit-hid-title">Telit 4G &amp; HID application integration</h2>
+          <p class="lede">An integration of the HID iCLASS SE reader module and the Telit LE910. The diagram runs from the reader module to the LE910 and on to the Telit cloud. Specifications, AppZone setup notes, and a demo video are below.</p>
+          <div class="pline__brands" role="group" aria-label="Partner brands">
+              <a class="chip" href="https://www.hidglobal.com/" target="_blank" rel="noopener noreferrer">HID<span class="sr-only"> (opens in a new window)</span></a>
+              <a class="chip" href="https://www.telit.com/" target="_blank" rel="noopener noreferrer">Telit<span class="sr-only"> (opens in a new window)</span></a>
+          </div>
+          <h3 class="app__label">Downloads and demo</h3>
+          <ul class="doc-list">
+            <li>
+              <a class="doc" href="../assets/docs/applications/iclass-se-reader-module-ds-en.pdf">
+                <span class="doc__kind">Specifications</span>
+                <span class="doc__name">HID iCLASS SE reader module</span>
+                <time datetime="2018-03-14">2018/03/14</time>
+              </a>
+            </li>
+            <li>
+              <a class="doc" href="../assets/docs/applications/iot-appzone-c-steps.pdf">
+                <span class="doc__kind">Setting Instructions</span>
+                <span class="doc__name">IoT-Module AppZone C–Steps</span>
+                <time datetime="2018-03-14">2018/03/14</time>
+              </a>
+            </li>
+            <li>
+              <a class="doc" href="../assets/docs/applications/telit-le910-cat1-datasheet.pdf">
+                <span class="doc__kind">LE910 Cat1 Specifications</span>
+                <span class="doc__name">Telit LE910 Cat1 Datasheet</span>
+                <time datetime="2018-03-14">2018/03/14</time>
+              </a>
+            </li>
+            <li>
+              <a class="doc doc--ext" href="https://www.youtube.com/watch?v=sqXPAW2dgGM" target="_blank" rel="noopener noreferrer">
+                <span class="doc__kind">Demo Video</span>
+                <span class="doc__name">Longtrump Demo Telit 4G Module &amp; HID NFC&amp;BLE system</span>
+                <time datetime="2018-02-12">2018/02/12</time>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="section section--cream" id="sps" aria-labelledby="sps-title">
+    <div class="wrap">
+      <div class="app">
+        <div class="app__figs reveal">
+            <figure>
+              <img src="../assets/images/applications/sps-sensors-telit-4g.png" alt="SPS sensors and Telit 4G system diagram: a sensor tag through a reader to a cellular module, then to the Telit cloud." width="1920" height="1080" loading="lazy">
+              <figcaption>Sensor tag, reader, cellular module, Telit cloud.</figcaption>
+            </figure>
+        </div>
+        <div class="app__body reveal" style="--d:80ms">
+          <p class="app__kicker">04</p>
+          <h2 id="sps-title">SPS Sensors &amp; Telit 4G System</h2>
+          <p class="lede">A system diagram for onsemi SPS (Smart Passive Sensors) and Telit 4G. The figure is marked for temperature and humidity. A sensor tag connects through a reader to a cellular module, and then to the Telit cloud.</p>
+          <div class="pline__brands" role="group" aria-label="Partner brands">
+              <a class="chip" href="https://www.onsemi.com/" target="_blank" rel="noopener noreferrer">onsemi<span class="sr-only"> (opens in a new window)</span></a>
+              <a class="chip" href="https://www.telit.com/" target="_blank" rel="noopener noreferrer">Telit<span class="sr-only"> (opens in a new window)</span></a>
+          </div>
+          <h3 class="app__label">Downloads</h3>
+          <ul class="doc-list">
+            <li>
+              <a class="doc" href="../assets/docs/applications/telit-le910-cat1-datasheet.pdf">
+                <span class="doc__kind">LE910 Cat1 Specifications</span>
+                <span class="doc__name">Telit LE910 Cat1 Datasheet</span>
+                <time datetime="2018-03-14">2018/03/14</time>
+              </a>
+            </li>
+            <li>
+              <a class="doc" href="../assets/docs/applications/iot-appzone-c-steps.pdf">
+                <span class="doc__kind">Setting Instructions</span>
+                <span class="doc__name">IoT-Module AppZone C–Steps</span>
+                <time datetime="2018-03-14">2018/03/14</time>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <section class="cta">
+    <div class="wrap cta__inner">
+      <div>
+        <h2>Putting these parts<br>into a design?</h2>
+        <p>Tell us the application and the schedule. Selection, documents, and samples stay with the same team.</p>
+      </div>
+      <div class="cta__actions">
+        <a class="btn" href="contact.html">Contact us
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M1 7h11M8 2.5 12.5 7 8 11.5" stroke="currentColor" stroke-width="1.2"/></svg>
+        </a>
+        <a class="btn btn--ghost" href="brands.html">See the product lines</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a class="brand" href="index.html" aria-label="Long Trump LTG home">
+          <img class="brand__logo" src="../assets/logo-ltg-light.png" alt="Long Trump LTG" width="280" height="70">
+        </a>
+        <p>Electronic component distribution. Engineering support and supply-chain discipline, so a design lands on schedule.</p>
+      </div>
+      <div class="footer__col">
+        <h4>Navigate</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="brands.html">Products</a></li>
+          <li><a href="applications.html">Applications</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Lines</h4>
+        <ul>
+          <li><a href="brands.html#wireless">Wireless and IoT</a></li>
+          <li><a href="brands.html#sensing">Sensing, power, and analog</a></li>
+          <li><a href="brands.html#battery">Batteries and power</a></li>
+          <li><a href="brands.html#longevity">Long-lifecycle parts</a></li>
+          <li><a href="rochester.html">Rochester stock search</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Contact</h4>
+        <ul>
+          <li>11F, No. 250, Sec. 1, Neihu Rd., Neihu Dist., Taipei City, Taiwan</li>
+          <li><a href="tel:+886226275966">+886 2 2627 5966</a></li>
+          <li><a href="mailto:service@longtrump.com.tw">service@longtrump.com.tw</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 Long Trump Corporation (LTG). All rights reserved.</span>
+      <span>ISO 9001:2015 certified</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
