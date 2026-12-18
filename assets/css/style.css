@@ -984,7 +984,7 @@ table.brands td {
 table.brands td:first-child {
   font-family: var(--serif);
   font-size: 17px;
-  white-space: nowrap;
+  white-space: normal;
 }
 table.brands tr:hover td { background: rgba(236, 226, 209, 0.4); }
 
@@ -1797,18 +1797,14 @@ table.rl-table td.rl-over a:hover { color: var(--accent); }
   table.brands td:nth-child(1)::before { content: "品牌"; }
   table.brands td:nth-child(2)::before { content: "領域"; }
   table.brands td:nth-child(3)::before { content: "對應應用"; }
-  table.brands td:nth-child(4)::before { content: "業務線"; }
   html[lang="zh-CN"] table.brands td:nth-child(2)::before { content: "领域"; }
   html[lang="zh-CN"] table.brands td:nth-child(3)::before { content: "对应应用"; }
-  html[lang="zh-CN"] table.brands td:nth-child(4)::before { content: "业务线"; }
   html[lang="en"] table.brands td:nth-child(1)::before { content: "Brand"; }
   html[lang="en"] table.brands td:nth-child(2)::before { content: "Field"; }
   html[lang="en"] table.brands td:nth-child(3)::before { content: "Applications"; }
-  html[lang="en"] table.brands td:nth-child(4)::before { content: "Line"; }
   html[lang="ja"] table.brands td:nth-child(1)::before { content: "ブランド"; }
   html[lang="ja"] table.brands td:nth-child(2)::before { content: "分野"; }
   html[lang="ja"] table.brands td:nth-child(3)::before { content: "用途"; }
-  html[lang="ja"] table.brands td:nth-child(4)::before { content: "事業"; }
   html[lang="en"] table.brands td,
   html[lang="ja"] table.brands td { grid-template-columns: 7.2em 1fr; }
   table.brands td:first-child {
@@ -2154,7 +2150,7 @@ a.chip:hover {
 
 /* ---------- Brand links on the product-line page ---------- */
 a.chip[target="_blank"]::after,
-table.brands a[target="_blank"]::after { content: " ↗"; }
+table.brands a[target="_blank"]:not(.brand-logo)::after { content: " ↗"; }
 a.chip--ext {
   background: transparent;
   border: 1px solid var(--line-light);
@@ -2165,19 +2161,94 @@ a.chip--ext:hover {
   border-color: var(--accent-ink);
   color: var(--accent-ink);
 }
-table.brands a {
+table.brands a:not(.brand-logo) {
   text-decoration: underline;
   text-underline-offset: 3px;
   text-decoration-thickness: 1px;
 }
+table.brands a.brand-logo { text-decoration: none; }
 table.brands a:hover { color: var(--accent-ink); }
-a.brand-ext {
-  margin-left: 10px;
+a.brand-ext,
+a.brand-catalog {
+  display: inline-block;
+  margin-top: 4px;
   font-family: var(--sans);
   font-size: 13px;
   letter-spacing: 0.02em;
   color: var(--accent-ink);
   white-space: nowrap;
+}
+.brand-cell {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.brand-logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 104px;
+  height: 56px;
+  padding: 6px 8px;
+  background: #fff;
+  border: 1px solid var(--line-light);
+  flex: none;
+}
+.brand-logo img {
+  max-width: 100%;
+  max-height: 40px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+.brand-cell__text { display: grid; gap: 2px; min-width: 0; }
+.logo-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: var(--s-6);
+}
+.logo-item { display: grid; gap: 8px; align-content: start; }
+.logo-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 148px;
+  padding: 18px 16px 16px;
+  background: #fff;
+  border: 1px solid var(--line-light);
+  text-decoration: none;
+  transition: border-color 0.3s var(--ease), transform 0.3s var(--ease);
+}
+.logo-card:hover { border-color: var(--ink); transform: translateY(-2px); }
+.logo-card img {
+  max-width: 100%;
+  max-height: 64px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+.logo-item__name {
+  font-family: var(--serif);
+  font-size: 16px;
+  line-height: 1.35;
+  text-align: center;
+}
+.logo-item__more {
+  justify-self: center;
+  font-size: 13px;
+  color: var(--accent-ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+@media (max-width: 980px) {
+  .logo-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 680px) {
+  .logo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .brand-cell { align-items: flex-start; }
 }
 
 /* ---------- HID / Figaro catalogs ---------- */
