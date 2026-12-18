@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add('js')</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>製品応用｜Long Trump（隆電）LTG</title>
+<meta name="description" content="Long Trump（隆電）の製品応用。Synzen CHARON フロントエンド GNSS モジュール、WIFI 空気品質センサ、Telit 4G と HID の統合、SPS センサと Telit 4G。系統図と、仕様書・説明書のダウンロード。">
+<meta name="theme-color" content="#0c1725">
+  <link rel="alternate" hreflang="zh-Hant" href="../applications.html">
+  <link rel="alternate" hreflang="zh-CN" href="../zh-cn/applications.html">
+  <link rel="alternate" hreflang="en" href="../en/applications.html">
+  <link rel="alternate" hreflang="ja" href="applications.html">
+  <link rel="alternate" hreflang="x-default" href="../applications.html">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500&family=Noto+Sans+SC:wght@400;500&family=Noto+Serif+JP:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">本文へスキップ</a>
+
+<header class="site-header is-solid" id="header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="index.html" aria-label="Long Trump（隆電）LTG ホーム">
+      <img class="brand__logo" src="../assets/logo-ltg-light.png" alt="Long Trump（隆電）LTG" width="280" height="70">
+    </a>
+    <nav class="nav" id="nav" aria-label="メインメニュー">
+      <a href="index.html">ホーム</a>
+      <a href="brands.html">製品</a>
+      <a href="applications.html" aria-current="page">製品応用</a>
+      <a href="rochester.html">Rochester</a>
+      <a href="about.html">会社情報</a>
+      <a href="contact.html">お問い合わせ</a>
+    <div class="lang-switch" role="group" aria-label="言語">
+      <a href="../applications.html" hreflang="zh-Hant" lang="zh-Hant">繁中</a>
+      <a href="../zh-cn/applications.html" hreflang="zh-CN" lang="zh-CN">简中</a>
+      <a href="../en/applications.html" hreflang="en" lang="en">English</a>
+      <a href="applications.html" hreflang="ja" lang="ja" aria-current="true">日本語</a>
+    </div>
+    </nav>
+    <a class="header-cta" href="contact.html">ご相談</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="nav" aria-label="メニューを開く" data-label-open="メニューを開く" data-label-close="メニューを閉じる">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-hero page-hero--image">
+    <div class="page-hero__media">
+      <img src="../images/module-pcb.png" alt="無線モジュール基板の接写。深い青の背景" width="1024" height="572">
+    </div>
+    <div class="wrap">
+      <h1>四つの応用。<br>部品をシステムへ。</h1>
+      <p>Long Trump（隆電）がまとめた応用統合の参考です。系統図、パートナー、ダウンロードできる仕様書と説明書を置いています。電気的な仕様は各文書に従ってください。</p>
+      <nav class="app-jump" aria-label="応用">
+        <a href="#charon">Synzen CHARON</a>
+        <a href="#air-quality">WIFI 空気品質</a>
+        <a href="#telit-hid">Telit 4G と HID</a>
+        <a href="#sps">SPS と Telit 4G</a>
+      </nav>
+    </div>
+  </section>
+
+  <article class="section section--paper" id="charon" aria-labelledby="charon-title">
+    <div class="wrap">
+      <div class="app">
+        <div class="app__figs reveal">
+            <figure>
+              <img src="../assets/images/applications/synzen-charon-1.jpg" alt="Synzen CHARON（SZA-N-4G32）フロントエンドモジュールの系統図。アンテナからモジュールを経て Telit の GNSS 受信機へ。" width="1274" height="847" loading="lazy">
+              <figcaption>接続：アンテナ、CHARON（SZA-N-4G32）、Telit 受信機。</figcaption>
+            </figure>
+            <figure>
+              <img src="../assets/images/applications/synzen-charon-2.jpg" alt="評価ボードの写真。CHARON フロントエンドモジュール、マルチバンドアンテナ、Telit 受信機を示す。" width="1065" height="534" loading="lazy">
+              <figcaption>評価ボード：CHARON、マルチバンドアンテナ、Telit 受信機。</figcaption>
+            </figure>
+        </div>
+        <div class="app__body reveal" style="--d:80ms">
+          <p class="app__kicker">01</p>
+          <h2 id="charon-title">Synzen CHARON フロントエンド GNSS モジュール</h2>
+          <p class="lede">Synzen の CHARON フロントエンドモジュール（SZA-N-4G32）と Telit の GNSS 受信機を結ぶ系統図です。1 枚目はアンテナ、フロントエンド、受信機の接続。2 枚目は評価ボード上の CHARON、マルチバンドアンテナ、Telit 受信機です。</p>
+          <div class="pline__brands" role="group" aria-label="パートナー">
+              <a class="chip" href="https://synzen.com.tw/" target="_blank" rel="noopener noreferrer">Synzen<span class="sr-only">（新しいウィンドウで開きます）</span></a>
+              <a class="chip" href="https://www.telit.com/" target="_blank" rel="noopener noreferrer">Telit<span class="sr-only">（新しいウィンドウで開きます）</span></a>
+          </div>
+          <h3 class="app__label">ダウンロード</h3>
+          <ul class="doc-list">
+            <li>
+              <a class="doc" href="../assets/docs/applications/charon-sza-n-4g32-fem.pdf">
+                <span class="doc__kind">仕様書</span>
+                <span class="doc__name">CHARON SZA-N-4G32 FEM</span>
+                <time datetime="2024-03-26">2024/03/26</time>
+              </a>
+            </li>
+            <li>
+              <a class="doc" href="../assets/docs/applications/charon-sza-n-4g32-datasheet-rev1-2.pdf">
+                <span class="doc__kind">設定説明</span>
+                <span class="doc__name">CHARON SZA-N-4G32 Datasheet Rev 1.2</span>
+                <time datetime="2024-03-26">2024/03/26</time>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="section section--cream" id="air-quality" aria-labelledby="air-quality-title">
+    <div class="wrap">
+      <div class="app">
+        <div class="app__figs reveal">
+            <figure>
+              <img src="../assets/images/applications/wifi-air-quality-sensor.png" alt="WIFI 空気品質センサ応用の系統図。電池、電源、Telit GS2011M、Figaro センサと基板写真。" width="1920" height="1080" loading="lazy">
+              <figcaption>系統と基板：電池、電源、Telit GS2011M、Figaro。</figcaption>
+            </figure>
+        </div>
+        <div class="app__body reveal" style="--d:80ms">
+          <p class="app__kicker">02</p>
+          <h2 id="air-quality-title">WIFI 空気品質センサ応用</h2>
+          <p class="lede">Figaro、JHT、Telit による空気品質センサの応用です。系統図は電池、電源、Telit GS2011M、Figaro センサと、基板の写真です。仕様、ハードウェア資料、操作手順は下のファイルを参照してください。</p>
+          <div class="pline__brands" role="group" aria-label="パートナー">
+              <a class="chip" href="http://www.figaro.co.jp/en/" target="_blank" rel="noopener noreferrer">Figaro<span class="sr-only">（新しいウィンドウで開きます）</span></a>
+              <a class="chip" href="http://www.jht-energy.com/" target="_blank" rel="noopener noreferrer">JHT<span class="sr-only">（新しいウィンドウで開きます）</span></a>
+              <a class="chip" href="https://www.telit.com/" target="_blank" rel="noopener noreferrer">Telit<span class="sr-only">（新しいウィンドウで開きます）</span></a>
+          </div>
+          <h3 class="app__label">ダウンロード</h3>
+          <ul class="doc-list">
+            <li>
+              <a class="doc" href="../assets/docs/applications/gs2011m-pb-00110.pdf">
+                <span class="doc__kind">Telit WIFI 仕様書</span>
+                <span class="doc__name">GS 2011M 製品説明書</span>
+                <time datetime="2018-03-14">2018/03/14</time>
+              </a>
+            </li>
+            <li>
+              <a class="doc" href="../assets/docs/applications/tgs8100.pdf">
+                <span class="doc__kind">Figaro CO2 仕様書</span>
+                <span class="doc__name">TGS 8100 Spec</span>
+                <time datetime="2018-03-14">2018/03/14</time>
+              </a>
+            </li>
+            <li>
+              <a class="doc" href="../assets/docs/applications/gs-figaro-sch-20160307.pdf">
+                <span class="doc__kind">応用統合ハードウェア資料</span>
+                <span class="doc__name">H/W 設計フォルダ</span>
+                <time datetime="2018-03-14">2018/03/14</time>
+              </a>
+            </li>
+            <li>
+              <a class="doc" href="../assets/docs/applications/gs2011m-figaro-tgs8100-userguide-v2.pdf">
+                <span class="doc__kind">操作手順の紹介</span>
+                <span class="doc__name">GS2011M + FIGARO(TGS8100) User Guide v2</span>
+                <time datetime="2018-03-14">2018/03/14</time>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="section section--paper" id="telit-hid" aria-labelledby="telit-hid-title">
+    <div class="wrap">
+      <div class="app">
+        <div class="app__figs reveal">
+            <figure>
+              <img src="../assets/images/applications/telit-4g-hid.png" alt="Telit 4G と HID の応用統合図。HID リーダーモジュールから Telit LE910 を経て Telit クラウドへ。" width="1920" height="1080" loading="lazy">
+              <figcaption>HID リーダーモジュール、Telit LE910、Telit クラウド。</figcaption>
+            </figure>
+        </div>
+        <div class="app__body reveal" style="--d:80ms">
+          <p class="app__kicker">03</p>
+          <h2 id="telit-hid-title">Telit 4G と HID の応用統合</h2>
+          <p class="lede">HID の iCLASS SE リーダーモジュールと Telit LE910 の応用統合です。系統図はリーダーモジュールから LE910 を経て Telit クラウドへ接続します。仕様書、AppZone の設定説明、操作デモは下記です。</p>
+          <div class="pline__brands" role="group" aria-label="パートナー">
+              <a class="chip" href="https://www.hidglobal.com/" target="_blank" rel="noopener noreferrer">HID<span class="sr-only">（新しいウィンドウで開きます）</span></a>
+              <a class="chip" href="https://www.telit.com/" target="_blank" rel="noopener noreferrer">Telit<span class="sr-only">（新しいウィンドウで開きます）</span></a>
+          </div>
+          <h3 class="app__label">ダウンロードとデモ</h3>
+          <ul class="doc-list">
+            <li>
+              <a class="doc" href="../assets/docs/applications/iclass-se-reader-module-ds-en.pdf">
+                <span class="doc__kind">仕様書</span>
+                <span class="doc__name">HID iCLASS SE reader module</span>
+                <time datetime="2018-03-14">2018/03/14</time>
+              </a>
+            </li>
+            <li>
+              <a class="doc" href="../assets/docs/applications/iot-appzone-c-steps.pdf">
+                <span class="doc__kind">IOT Appzone 設定説明書</span>
+                <span class="doc__name">IoT-Module AppZone C–Steps</span>
+                <time datetime="2018-03-14">2018/03/14</time>
+              </a>
+            </li>
+            <li>
+              <a class="doc" href="../assets/docs/applications/telit-le910-cat1-datasheet.pdf">
+                <span class="doc__kind">LE910 Cat1 仕様書</span>
+                <span class="doc__name">Telit LE910 Cat1 Datasheet</span>
+                <time datetime="2018-03-14">2018/03/14</time>
+              </a>
+            </li>
+            <li>
+              <a class="doc doc--ext" href="https://www.youtube.com/watch?v=sqXPAW2dgGM" target="_blank" rel="noopener noreferrer">
+                <span class="doc__kind">操作デモ</span>
+                <span class="doc__name">Longtrump Demo Telit 4G Module &amp; HID NFC&amp;BLE system</span>
+                <time datetime="2018-02-12">2018/02/12</time>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="section section--cream" id="sps" aria-labelledby="sps-title">
+    <div class="wrap">
+      <div class="app">
+        <div class="app__figs reveal">
+            <figure>
+              <img src="../assets/images/applications/sps-sensors-telit-4g.png" alt="SPS センサと Telit 4G の系統図。センサタグからリーダー、セルラーモジュールを経て Telit クラウドへ。" width="1920" height="1080" loading="lazy">
+              <figcaption>センサタグ、リーダー、セルラーモジュール、Telit クラウド。</figcaption>
+            </figure>
+        </div>
+        <div class="app__body reveal" style="--d:80ms">
+          <p class="app__kicker">04</p>
+          <h2 id="sps-title">SPS センサと Telit 4G システム</h2>
+          <p class="lede">onsemi の SPS（Smart Passive Sensors）と Telit 4G の系統図で、図中の表示は温湿度です。センサタグからリーダー、セルラーモジュールを経て Telit クラウドへ接続します。</p>
+          <div class="pline__brands" role="group" aria-label="パートナー">
+              <a class="chip" href="https://www.onsemi.com/" target="_blank" rel="noopener noreferrer">onsemi<span class="sr-only">（新しいウィンドウで開きます）</span></a>
+              <a class="chip" href="https://www.telit.com/" target="_blank" rel="noopener noreferrer">Telit<span class="sr-only">（新しいウィンドウで開きます）</span></a>
+          </div>
+          <h3 class="app__label">ダウンロード</h3>
+          <ul class="doc-list">
+            <li>
+              <a class="doc" href="../assets/docs/applications/telit-le910-cat1-datasheet.pdf">
+                <span class="doc__kind">LE910 Cat1 仕様書</span>
+                <span class="doc__name">Telit LE910 Cat1 Datasheet</span>
+                <time datetime="2018-03-14">2018/03/14</time>
+              </a>
+            </li>
+            <li>
+              <a class="doc" href="../assets/docs/applications/iot-appzone-c-steps.pdf">
+                <span class="doc__kind">IOT Appzone 設定説明書</span>
+                <span class="doc__name">IoT-Module AppZone C–Steps</span>
+                <time datetime="2018-03-14">2018/03/14</time>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <section class="cta">
+    <div class="wrap cta__inner">
+      <div>
+        <h2>これらの部品を<br>設計に載せますか。</h2>
+        <p>用途と日程を知らせてください。選定、資料、サンプルは同じ担当が受けます。</p>
+      </div>
+      <div class="cta__actions">
+        <a class="btn" href="contact.html">連絡する
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M1 7h11M8 2.5 12.5 7 8 11.5" stroke="currentColor" stroke-width="1.2"/></svg>
+        </a>
+        <a class="btn btn--ghost" href="brands.html">製品ラインを見る</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a class="brand" href="index.html" aria-label="Long Trump（隆電）LTG ホーム">
+          <img class="brand__logo" src="../assets/logo-ltg-light.png" alt="Long Trump（隆電）LTG" width="280" height="70">
+        </a>
+        <p>電子部品の商社。技術支援とサプライチェーンの規律で、設計を予定どおり量産へ。</p>
+      </div>
+      <div class="footer__col">
+        <h4>案内</h4>
+        <ul>
+          <li><a href="index.html">ホーム</a></li>
+          <li><a href="brands.html">製品</a></li>
+          <li><a href="applications.html">製品応用</a></li>
+          <li><a href="about.html">会社情報</a></li>
+          <li><a href="contact.html">お問い合わせ</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>製品</h4>
+        <ul>
+          <li><a href="brands.html#wireless">無線と IoT</a></li>
+          <li><a href="brands.html#sensing">センシング、パワー、アナログ</a></li>
+          <li><a href="brands.html#battery">電池と電源</a></li>
+          <li><a href="brands.html#longevity">長期供給品</a></li>
+          <li><a href="rochester.html">Rochester 在庫検索</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>連絡先</h4>
+        <ul>
+          <li>台湾台北市内湖区内湖路一段250号11階</li>
+          <li><a href="tel:+886226275966">+886 2 2627 5966</a></li>
+          <li><a href="mailto:service@longtrump.com.tw">service@longtrump.com.tw</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 隆電股份有限公司（Long Trump / LTG）. All rights reserved.</span>
+      <span>ISO 9001:2015 認証</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
