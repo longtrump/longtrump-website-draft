@@ -773,7 +773,7 @@ html[lang="ja"] .hero__meta dl {
 /* ---------- 13. Locations ---------- */
 .loc-grid {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: clamp(20px, 2.6vw, 36px);
   margin-top: var(--s-8);
 }
@@ -784,6 +784,22 @@ html[lang="ja"] .hero__meta dl {
 }
 .loc h3 { font-size: 20px; }
 .loc p { font-size: 17px; color: var(--on-light); line-height: 1.6; }
+
+.office-list {
+  display: grid;
+  gap: 14px;
+  margin: 0;
+  font-size: 1.0625rem;
+}
+.office-list li {
+  display: grid;
+  gap: 4px;
+  padding-bottom: 10px;
+}
+.office-list .muted {
+  color: var(--on-light-muted);
+  line-height: 1.55;
+}
 
 /* ---------- 14. CTA ---------- */
 .cta {
