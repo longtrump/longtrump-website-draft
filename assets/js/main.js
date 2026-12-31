@@ -1,4 +1,4 @@
-/* LTG — interaction layer
+/* 隆電 — interaction layer
    Kept intentionally small: header state, mobile nav, scroll reveal.
    Everything degrades gracefully without JS. */
 
@@ -125,6 +125,43 @@
       var href = a.getAttribute('href');
       if (!href || /^(?:[a-z]+:|\/\/)/i.test(href)) return;
       a.setAttribute('href', href.split('#')[0].split('?')[0] + langSuffix);
+    });
+  }
+
+  /* About-page image lightbox */
+  var lightbox = document.getElementById('lightbox');
+  if (lightbox) {
+    var lightboxImg = lightbox.querySelector('.lightbox__img');
+    var closeBtn = lightbox.querySelector('.lightbox__close');
+    var lastFocus = null;
+
+    function openLightbox(src, alt) {
+      lastFocus = document.activeElement;
+      lightboxImg.src = src;
+      lightboxImg.alt = alt || '';
+      lightbox.hidden = false;
+      document.body.style.overflow = 'hidden';
+      if (closeBtn) closeBtn.focus();
+    }
+
+    function closeLightbox() {
+      lightbox.hidden = true;
+      lightboxImg.removeAttribute('src');
+      document.body.style.overflow = '';
+      if (lastFocus && lastFocus.focus) lastFocus.focus();
+    }
+
+    Array.prototype.forEach.call(document.querySelectorAll('[data-lightbox]'), function (btn) {
+      btn.addEventListener('click', function () {
+        openLightbox(btn.getAttribute('data-lightbox'), btn.getAttribute('data-lightbox-alt'));
+      });
+    });
+
+    lightbox.addEventListener('click', function (e) {
+      if (e.target === lightbox || e.target === closeBtn) closeLightbox();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (!lightbox.hidden && e.key === 'Escape') closeLightbox();
     });
   }
 })();

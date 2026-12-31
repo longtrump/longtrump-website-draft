@@ -1,5 +1,5 @@
 /* =========================================================
-   LTG 隆電 — Corporate identity site
+   隆電 — Corporate identity site
    Design: editorial clarity, navy + cream, copper accent
    8pt spacing grid · fluid type · WCAG AA
    ========================================================= */
@@ -2403,4 +2403,194 @@ table.catalog tr:hover td { background: rgba(236, 226, 209, 0.35); }
   html[lang="en"] table.catalog--duo td:nth-child(2)::before { content: "Description"; }
   html[lang="ja"] table.catalog--duo td:nth-child(1)::before { content: "型番"; }
   html[lang="ja"] table.catalog--duo td:nth-child(2)::before { content: "説明"; }
+}
+
+/* ---------- About page (official company profile) ---------- */
+.about-subnav {
+  position: sticky;
+  top: 72px;
+  z-index: 40;
+  background: rgba(251, 247, 239, 0.94);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line-light);
+}
+.about-subnav__inner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 22px;
+  padding-block: 14px;
+}
+.about-subnav a {
+  font-size: 14px;
+  letter-spacing: 0.04em;
+  color: var(--on-light-muted);
+}
+.about-subnav a:hover,
+.about-subnav a:focus-visible { color: var(--accent-ink); }
+
+.about-prose { margin-top: var(--s-5); max-width: 46em; }
+.about-mv { margin-top: var(--s-8); }
+.about-pillars {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(24px, 3vw, 40px);
+  margin-top: var(--s-8);
+}
+.about-pillar h3 {
+  font-size: var(--fs-lead);
+  margin-bottom: 10px;
+}
+.about-pillar ul { display: grid; gap: 8px; }
+.about-pillar li {
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+  font-size: 17px;
+}
+.about-pillar li::before {
+  content: "";
+  width: 5px;
+  height: 5px;
+  background: var(--accent);
+  flex: none;
+  transform: translateY(-2px);
+}
+.about-prose + .about-mv,
+#profile .quote cite {
+  display: block;
+  margin-top: var(--s-3);
+  font-family: var(--sans);
+  font-style: normal;
+  font-size: 17px;
+  letter-spacing: 0.015em;
+  line-height: 1.75;
+  color: var(--on-light);
+  max-width: 46em;
+}
+
+.about-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: var(--s-5);
+}
+.about-gallery__item { margin: 0; }
+.about-gallery__btn,
+.about-iso__btn {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: zoom-in;
+}
+.about-gallery img,
+.about-iso img {
+  width: 100%;
+  height: auto;
+  background: var(--cream);
+}
+.about-gallery__item:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+  max-width: 520px;
+}
+
+.about-group {
+  margin-top: var(--s-4);
+  font-size: 13px;
+  letter-spacing: 0.18em;
+  color: var(--accent-ink);
+}
+.about-office-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+  margin: var(--s-4) 0 var(--s-6);
+}
+.about-office-nav a {
+  font-size: 15px;
+  border-bottom: 1px solid var(--line-light);
+  padding-bottom: 2px;
+}
+.about-office {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: clamp(20px, 3vw, 40px);
+  padding-block: var(--s-6);
+  border-top: 1px solid var(--line-light);
+}
+.about-office h3 { font-size: var(--fs-title); }
+.about-office__eng {
+  margin: 6px 0 14px;
+  color: var(--on-light-muted);
+}
+.about-office__card p { margin-top: 6px; }
+.about-office__map iframe,
+.about-location__map iframe {
+  width: 100%;
+  border: 0;
+  background: var(--cream-2);
+}
+
+.about-iso {
+  margin: var(--s-6) 0 0;
+  max-width: 560px;
+}
+.about-iso figcaption { margin-top: 12px; }
+.about-iso figcaption a {
+  color: var(--accent-ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.about-location {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: clamp(24px, 4vw, 56px);
+  margin-top: var(--s-6);
+  align-items: start;
+}
+.about-location h3 { font-size: var(--fs-title); }
+.about-location p { margin: 12px 0 18px; }
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: grid;
+  place-items: center;
+  padding: 32px;
+  background: rgba(12, 23, 37, 0.88);
+}
+.lightbox[hidden] { display: none; }
+.lightbox__img {
+  max-width: min(1100px, 100%);
+  max-height: calc(100vh - 64px);
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+.lightbox__close {
+  position: absolute;
+  top: 16px;
+  right: 18px;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  background: transparent;
+  color: var(--cream);
+  font-size: 32px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+@media (max-width: 860px) {
+  .about-pillars,
+  .about-office,
+  .about-location { grid-template-columns: 1fr; }
+  .about-subnav { top: 64px; }
+}
+@media (max-width: 620px) {
+  .about-gallery { grid-template-columns: 1fr; }
+  .about-gallery__item:last-child:nth-child(odd) { max-width: none; }
 }
