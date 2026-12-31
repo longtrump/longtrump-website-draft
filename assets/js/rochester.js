@@ -460,7 +460,7 @@
 
     var acts = el('div', 'rl-none__acts');
     var retry = el('a', 'rl-btn rl-btn--solid', ui.askUs);
-    retry.href = 'mailto:service@longtrump.com.tw?subject=' + encodeURIComponent(ui.mailSubject(q));
+    retry.href = 'mailto:marketing@longtrump.com.tw?subject=' + encodeURIComponent(ui.mailSubject(q));
     acts.appendChild(retry);
     var rocelec = el('a', 'rl-btn', ui.rocelec);
     rocelec.href = 'https://www.rocelec.com/';
@@ -488,7 +488,7 @@
     retry.addEventListener('click', function () { search(q); });
     acts.appendChild(retry);
     var mail = el('a', 'rl-btn rl-btn--solid', ui.emailUs);
-    mail.href = 'mailto:service@longtrump.com.tw?subject=' + encodeURIComponent(ui.mailSubject(q));
+    mail.href = 'mailto:marketing@longtrump.com.tw?subject=' + encodeURIComponent(ui.mailSubject(q));
     acts.appendChild(mail);
     box.appendChild(acts);
 
