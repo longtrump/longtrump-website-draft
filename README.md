@@ -108,7 +108,7 @@ GET https://4j91yv4ms6.execute-api.us-east-1.amazonaws.com/fetch?key=<料號或�
 ## 上線前需要確認／替換
 
 1. **地址與電話**：目前用「台北市內湖區內湖路一段 250 號 11 樓 / +886 2 2627 5966」，請以公司登記與官網公告為準。
-2. **業務信箱**：頁面用 `service@longtrump.com.tw` 佔位，請換成實際對外窗口。
+2. **業務信箱**：頁面使用 `marketing@longtrump.com.tw`。
 3. **表單**：`contact.html` 是示範表單（前端提示，不送出）。上線要接 Formspree／自家 API，或改成 mailto。
 4. **品牌 Logo**：目前只放品牌名稱文字。正式上線建議換成授權正確的原廠 logo（需確認各原廠 CI 使用規範）。
 5. **隱私權政策／Cookie**：有表單、GA、`contact.html` 的 Google 地圖嵌入（會載入 Google cookie／紀錄），以及 `rochester.html` 的查詢（會把料號送到 AWS API Gateway）的話要補。
