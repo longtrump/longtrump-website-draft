@@ -1,7 +1,7 @@
-/* LTG — Rochester inventory lookup (Search Engine)
+/* 隆電 — Rochester inventory lookup (Search Engine)
    Faithful port of the Rochester query page used on longtrump.com.tw:
    same stock API, same 16 output columns, same custom price-rate formula.
-   Prices are LTG's own quotes (cost / (1 - margin)), not Rochester list prices. */
+   Prices are Long Trump's own quotes (cost / (1 - margin)), not Rochester list prices. */
 
 (function () {
   'use strict';
